@@ -1,0 +1,12 @@
+M:\BT_WEEK02\BT01\bin\Debug\BT01.exe.config
+M:\BT_WEEK02\BT01\bin\Debug\BT01.exe
+M:\BT_WEEK02\BT01\bin\Debug\BT01.pdb
+M:\BT_WEEK02\BT01\obj\Debug\BT01.csproj.AssemblyReference.cache
+M:\BT_WEEK02\BT01\obj\Debug\BT01.Properties.Resources.resources
+M:\BT_WEEK02\BT01\obj\Debug\BT01.csproj.GenerateResource.cache
+M:\BT_WEEK02\BT01\obj\Debug\BT01.csproj.CoreCompileInputs.cache
+M:\BT_WEEK02\BT01\obj\Debug\BT01.exe
+M:\BT_WEEK02\BT01\obj\Debug\BT01.pdb
+M:\BT_WEEK02\BT01\obj\Debug\BT01.Form1.resources
+M:\BT_WEEK02\BT01\obj\Debug\BT01.FormCalc.resources
+M:\BT_WEEK02\BT01\obj\Debug\BT01.FormNumber.resources
